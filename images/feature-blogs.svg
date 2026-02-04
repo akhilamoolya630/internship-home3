@@ -1,0 +1,50 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#1a1a24" rx="16"/>
+  
+  <!-- Title -->
+  <text x="200" y="35" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#cbd5e1" text-anchor="middle">Engineering Blog Articles</text>
+  
+  <!-- Blog post cards -->
+  <g>
+    <!-- Card 1 -->
+    <rect x="40" y="60" width="320" height="50" fill="#232333" stroke="#8b5cf6" stroke-width="2" rx="8"/>
+    <circle cx="60" cy="85" r="12" fill="#4285F4"/>
+    <text x="60" y="90" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+    <text x="85" y="80" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Distributed Systems at Scale</text>
+    <text x="85" y="97" font-family="Inter, sans-serif" font-size="11" fill="#94a3b8">Building resilient microservices architecture</text>
+    
+    <!-- Card 2 -->
+    <rect x="40" y="125" width="320" height="50" fill="#232333" stroke="#10b981" stroke-width="2" rx="8"/>
+    <circle cx="60" cy="150" r="12" fill="#FF9900"/>
+    <text x="60" y="154" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">AWS</text>
+    <text x="85" y="145" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Serverless Best Practices</text>
+    <text x="85" y="162" font-family="Inter, sans-serif" font-size="11" fill="#94a3b8">Lambda optimization and cost reduction</text>
+    
+    <!-- Card 3 -->
+    <rect x="40" y="190" width="320" height="50" fill="#232333" stroke="#22d3ee" stroke-width="2" rx="8"/>
+    <circle cx="60" cy="215" r="12" fill="#E50914"/>
+    <text x="60" y="219" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">NFX</text>
+    <text x="85" y="210" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Video Streaming Infrastructure</text>
+    <text x="85" y="227" font-family="Inter, sans-serif" font-size="11" fill="#94a3b8">CDN optimization and adaptive bitrate</text>
+  </g>
+  
+  <!-- Read icon -->
+  <g transform="translate(330, 70)">
+    <circle cx="0" cy="0" r="8" fill="#8b5cf6" opacity="0.2"/>
+    <path d="M -3,-2 L 3,-2 L 3,2 L -3,2 Z M 0,-2 L 0,2 M -2,0 L 2,0" stroke="#8b5cf6" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <g transform="translate(330, 135)">
+    <circle cx="0" cy="0" r="8" fill="#10b981" opacity="0.2"/>
+    <path d="M -3,-2 L 3,-2 L 3,2 L -3,2 Z M 0,-2 L 0,2 M -2,0 L 2,0" stroke="#10b981" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <g transform="translate(330, 200)">
+    <circle cx="0" cy="0" r="8" fill="#22d3ee" opacity="0.2"/>
+    <path d="M -3,-2 L 3,-2 L 3,2 L -3,2 Z M 0,-2 L 0,2 M -2,0 L 2,0" stroke="#22d3ee" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Bottom note -->
+  <text x="200" y="270" font-family="Inter, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-style="italic">Learn from industry leaders</text>
+</svg>

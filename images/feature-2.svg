@@ -1,0 +1,73 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Desk workspace with keyboard and notebook -->
+  <defs>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a574;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b8935c;stop-opacity:1" />
+    </linearGradient>
+    <pattern id="woodgrain" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="20" stroke="#a8845a" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background - wooden desk -->
+  <rect width="600" height="400" fill="url(#wood)"/>
+  <rect width="600" height="400" fill="url(#woodgrain)"/>
+  
+  <!-- Keyboard (green mechanical) -->
+  <rect x="150" y="200" width="300" height="120" fill="#2d4a3e" rx="8" stroke="#1a2e26" stroke-width="3"/>
+  <!-- Keys -->
+  <g id="keys">
+    <!-- Row 1 -->
+    <rect x="165" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="190" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="215" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="240" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="265" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="290" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="315" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="340" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="365" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="390" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="415" y="215" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    
+    <!-- Row 2 -->
+    <rect x="175" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="200" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="225" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="250" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="275" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="300" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="325" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="350" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="375" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    <rect x="400" y="245" width="20" height="20" fill="#4a6d5a" rx="3"/>
+    
+    <!-- Row 3 - Space bar -->
+    <rect x="240" y="275" width="120" height="25" fill="#4a6d5a" rx="4"/>
+  </g>
+  
+  <!-- Notebook on left -->
+  <rect x="30" y="150" width="90" height="120" fill="#2d4a3e" rx="4"/>
+  <rect x="35" y="155" width="80" height="110" fill="#f5f1e8" rx="2"/>
+  <!-- Lines on notebook -->
+  <line x1="45" y1="170" x2="105" y2="170" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="45" y1="185" x2="105" y2="185" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="45" y1="200" x2="105" y2="200" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="45" y1="215" x2="105" y2="215" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="45" y1="230" x2="105" y2="230" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="45" y1="245" x2="95" y2="245" stroke="#c0c0c0" stroke-width="1"/>
+  
+  <!-- Glasses -->
+  <g transform="translate(480, 180)">
+    <ellipse cx="0" cy="0" rx="25" ry="20" fill="none" stroke="#333" stroke-width="3"/>
+    <ellipse cx="50" cy="0" rx="25" ry="20" fill="none" stroke="#333" stroke-width="3"/>
+    <line x1="25" y1="0" x2="25" y2="0" stroke="#333" stroke-width="3"/>
+    <path d="M -25 0 L -35 5" stroke="#333" stroke-width="3" fill="none"/>
+    <path d="M 75 0 L 85 5" stroke="#333" stroke-width="3" fill="none"/>
+  </g>
+  
+  <!-- Pen -->
+  <rect x="130" y="250" width="8" height="80" fill="#3b82f6" rx="2" transform="rotate(-20 134 290)"/>
+  <polygon points="130,248 138,248 134,238" fill="#1e3a8a" transform="rotate(-20 134 243)"/>
+</svg>

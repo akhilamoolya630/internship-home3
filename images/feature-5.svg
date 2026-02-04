@@ -1,0 +1,62 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Laptop with video conference -->
+  <defs>
+    <linearGradient id="desk5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0e7ee;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c5d3dd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="url(#desk5)"/>
+  
+  <!-- Laptop base -->
+  <rect x="80" y="260" width="440" height="110" fill="#4b5563" rx="8"/>
+  <rect x="85" y="265" width="430" height="100" fill="#6b7280" rx="6"/>
+  
+  <!-- Laptop screen -->
+  <rect x="100" y="80" width="400" height="190" fill="#1f2937" rx="10" stroke="#111827" stroke-width="8"/>
+  <rect x="110" y="90" width="380" height="170" fill="#0f172a" rx="6"/>
+  
+  <!-- Video call interface -->
+  <!-- Top bar -->
+  <rect x="110" y="90" width="380" height="25" fill="#1e293b"/>
+  <circle cx="125" cy="102" r="5" fill="#10b981"/>
+  <text x="140" y="106" font-family="sans-serif" font-size="11" fill="#e2e8f0">Team Meeting</text>
+  
+  <!-- Video grid - 4 participants -->
+  <!-- Person 1 -->
+  <rect x="120" y="125" width="175" height="120" fill="#334155" rx="4"/>
+  <circle cx="207" cy="165" r="25" fill="#8b5cf6"/>
+  <text x="207" y="173" font-family="sans-serif" font-size="20" fill="#fff" text-anchor="middle">JS</text>
+  <text x="125" y="238" font-family="sans-serif" font-size="10" fill="#e2e8f0">John Smith</text>
+  <rect x="125" y="225" width="20" height="15" fill="#ef4444" rx="2"/>
+  <text x="130" y="235" font-family="sans-serif" font-size="8" fill="#fff">🎤</text>
+  
+  <!-- Person 2 -->
+  <rect x="305" y="125" width="175" height="120" fill="#334155" rx="4"/>
+  <circle cx="392" cy="165" r="25" fill="#10b981"/>
+  <text x="392" y="173" font-family="sans-serif" font-size="20" fill="#fff" text-anchor="middle">AK</text>
+  <text x="310" y="238" font-family="sans-serif" font-size="10" fill="#e2e8f0">Alice Kim</text>
+  
+  <!-- Controls at bottom -->
+  <g transform="translate(250, 265)">
+    <circle cx="0" cy="0" r="15" fill="#ef4444"/>
+    <text x="0" y="5" font-family="sans-serif" font-size="16" fill="#fff" text-anchor="middle">⏹</text>
+  </g>
+  
+  <!-- Notebook with pen -->
+  <rect x="30" y="200" width="70" height="100" fill="#1e293b" rx="4"/>
+  <rect x="35" y="205" width="60" height="90" fill="#f8fafc" rx="2"/>
+  <line x1="45" y1="220" x2="85" y2="220" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="45" y1="235" x2="85" y2="235" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="45" y1="250" x2="80" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+  
+  <!-- Pen -->
+  <rect x="90" y="240" width="6" height="60" fill="#3b82f6" rx="2"/>
+  <polygon points="90,238 96,238 93,228" fill="#1e3a8a"/>
+  
+  <!-- Water bottle -->
+  <rect x="540" y="220" width="30" height="70" fill="#dbeafe" rx="8" stroke="#3b82f6" stroke-width="2"/>
+  <ellipse cx="555" cy="220" rx="15" ry="8" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/>
+</svg>

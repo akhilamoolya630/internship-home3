@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIONYX - Advanced Algorithm Training & System Design Platform</title>
+    <meta name="description"
+        content="The elite engineering preparation platform for mastering complex algorithms, data structures, and software architecture. Advanced curriculum for senior engineering roles.">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="css/theme.css">
+
+    <style>
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            animation: slideInLeft 1s ease-out;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(236, 72, 153, 0.2));
+            border: 1px solid var(--border);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero-badge i {
+            color: var(--primary);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .hero h1 .gradient-text {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        .hero-features {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.8s ease-out 0.8s both;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+        }
+
+        .hero-feature i {
+            color: var(--success);
+            font-size: 1.2rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease-out 1s both;
+        }
+
+        .hero-cta .btn {
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            animation: fadeInUp 0.8s ease-out 1.2s both;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-stat-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-visual {
+            position: relative;
+            animation: slideInRight 1s ease-out 0.3s both;
+        }
+
+        .hero-image-container {
+            position: relative;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: var(--surface-elevated);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-lg);
+            backdrop-filter: blur(10px);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .floating-card-1 {
+            top: 10%;
+            right: -10%;
+            animation-delay: 0.5s;
+        }
+
+        .floating-card-2 {
+            bottom: 15%;
+            left: -10%;
+            animation-delay: 1s;
+        }
+
+        .floating-card h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .floating-card p {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(236, 72, 153, 0.2));
+            border: 1px solid var(--border);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            transition: all var(--transition-base);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform var(--transition-base);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--border-hover);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 200px;
+            border-radius: var(--radius-lg);
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            background: var(--background);
+            border: 1px solid var(--border);
+        }
+
+        .feature-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-base);
+        }
+
+        .feature-card:hover .feature-image img {
+            transform: scale(1.05);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(236, 72, 153, 0.05));
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            transition: all var(--transition-base);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .stat-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+            box-shadow: var(--glow-primary);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .cta-container {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: var(--radius-xl);
+            padding: 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .cta-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+            opacity: 0.3;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-container h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .cta-container p {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-buttons .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-white {
+            background: white;
+            color: var(--primary);
+            border: none;
+        }
+
+        .btn-white:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+        }
+
+        /* Contact Section with Animated Background */
+        .contact-section {
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0a1628 0%, #0f2847 50%, #0a1628 100%);
+        }
+
+        /* Animated dot pattern background */
+        .contact-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .dot-pattern {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        .animated-dots {
+            position: absolute;
+            right: -10%;
+            bottom: -10%;
+            width: 70%;
+            height: 70%;
+            animation: rotateDots 20s linear infinite;
+        }
+
+        @keyframes rotateDots {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .contact-grid {
+            position: relative;
+            z-index: 10;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .contact-info {
+            color: white;
+        }
+
+        .contact-badge {
+            display: inline-block;
+            color: #60a5fa;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .contact-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .contact-title .highlight {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact-description {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-detail-item {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .contact-detail-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(96, 165, 250, 0.3);
+            transform: translateX(10px);
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #60a5fa, #3b82f6);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-icon i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .contact-detail-content {
+            flex: 1;
+        }
+
+        .contact-detail-label {
+            font-size: 0.85rem;
+            color: #60a5fa;
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-detail-value {
+            font-size: 1.1rem;
+            color: white;
+            font-weight: 600;
+        }
+
+        .contact-form-container {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 1.25rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            padding: 1rem 1.25rem;
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all var(--transition-base);
+        }
+
+        .form-input::placeholder,
+        .form-textarea::placeholder {
+            color: #64748b;
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: #60a5fa;
+            background: rgba(30, 41, 59, 0.8);
+            box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+        }
+
+        .form-input-icon {
+            position: relative;
+        }
+
+        .form-input-icon input {
+            padding-right: 3rem;
+        }
+
+        .input-icon {
+            position: absolute;
+            right: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #64748b;
+        }
+
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Quick Contact Cards */
+        .quick-contact-grid {
+            position: relative;
+            z-index: 10;
+        }
+
+        .quick-contact-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 1.75rem 1.25rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .quick-contact-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(96, 165, 250, 0.3);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(96, 165, 250, 0.2);
+        }
+
+        .quick-contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #60a5fa, #3b82f6);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .quick-contact-card:hover .quick-contact-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 25px rgba(96, 165, 250, 0.4);
+        }
+
+        .social-links a:hover {
+            background: rgba(96, 165, 250, 0.3) !important;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(96, 165, 250, 0.3);
+        }
+
+        .form-submit {
+            padding: 1.25rem 2.5rem;
+            background: linear-gradient(135deg, #a855f7, #ec4899);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all var(--transition-base);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px rgba(168, 85, 247, 0.4);
+        }
+
+        .form-submit i {
+            transition: transform 0.3s ease;
+        }
+
+        .form-submit:hover i {
+            transform: translateX(5px);
+        }
+
+        @media (max-width: 968px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .quick-contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .quick-contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--surface);
+            border-top: 1px solid var(--border);
+            padding: 3rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: var(--surface-elevated);
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            transition: all var(--transition-base);
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .footer-section h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color var(--transition-base);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-container {
+                padding: 3rem 2rem;
+            }
+
+            .cta-container h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <i class="fas fa-code"></i>
+            <span class="logo-text">AIONYX</span>
+        </a>
+        <div class="nav-links">
+            <div class="theme-toggle-inline" id="themeToggleNav">
+                <div class="toggle-switch">
+                    <div class="toggle-slider"></div>
+                </div>
+            </div>
+            <a href="student-login.html" class="nav-btn btn-login">Login</a>
+            <a href="student-signup.html" class="nav-btn btn-signup">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Trusted by 10,000+ Students</span>
+                    </div>
+
+                    <h1>
+                        Master <span class="gradient-text">Coding Interviews</span> with AI-Powered Learning
+                    </h1>
+
+                    <p class="hero-description">
+                        Transform your interview preparation with our comprehensive platform. Learn algorithms,
+                        data structures, and problem-solving patterns from industry experts.
+                    </p>
+
+                    <div class="hero-features">
+                        <div class="hero-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>500+ Curated Problems with Detailed Solutions</span>
+                        </div>
+                        <div class="hero-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert-Led Video Explanations & Walkthroughs</span>
+                        </div>
+                        <div class="hero-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Real Interview Questions from Top Companies</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="student-signup.html" class="btn btn-primary">
+                            Get Started
+                        </a>
+                        <a href="#features" class="btn btn-outline">
+                            View Curriculum
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">500+</span>
+                            <span class="hero-stat-label">Problems</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">10K+</span>
+                            <span class="hero-stat-label">Students</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">95%</span>
+                            <span class="hero-stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-container">
+                        <img src="images/hero_coding_workspace.png" alt="Coding Workspace">
+                    </div>
+
+                    <div class="floating-card floating-card-1">
+                        <h4>Active Students</h4>
+                        <p>2,847</p>
+                    </div>
+
+                    <div class="floating-card floating-card-2">
+                        <h4>Completion Rate</h4>
+                        <p>95%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Coding Problems</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <span class="stat-number">10,000+</span>
+                    <span class="stat-label">Active Students</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <span class="stat-number">95%</span>
+                    <span class="stat-label">Success Rate</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Companies Hired</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Features</span>
+                <h2 class="section-title">Everything You Need to Succeed</h2>
+                <p class="section-description">
+                    Our comprehensive platform provides all the tools and resources you need to ace your coding
+                    interviews.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/course-1.jpg" alt="DSA Fundamentals">
+                    </div>
+                    <h3>DSA Fundamentals</h3>
+                    <p>Learn core Data Structures and Algorithms concepts including arrays, strings, recursion, time complexity, and problem-solving techniques. Perfect for beginners starting coding interviews.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/course-2.jpg" alt="Advanced Data Structures">
+                    </div>
+                    <h3>Advanced Data Structures</h3>
+                    <p>Master complex structures such as Trees, Graphs, Heaps, Tries, Segment Trees, and Hashing to solve high-level interview problems efficiently.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/course-3.jpg" alt="Algorithm Pattern Recognition">
+                    </div>
+                    <h3>Algorithm Pattern Recognition</h3>
+                    <p>Learn commonly used coding interview patterns like Sliding Window, Two Pointers, Binary Search, Greedy Algorithms, and Dynamic Programming.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/course-4.jpg" alt="Dynamic Programming Masterclass">
+                    </div>
+                    <h3>Dynamic Programming Masterclass</h3>
+                    <p>Understand DP from basics to advanced optimization techniques with real interview-level problems and visualization methods.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/course-5.jpg" alt="Graph Algorithms for Interviews">
+                    </div>
+                    <h3>Graph Algorithms for Interviews</h3>
+                    <p>Learn BFS, DFS, Shortest Path Algorithms, Topological Sorting, and Graph Traversal techniques used in real technical interviews.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="images/course-6.jpg" alt="Interview Coding Practice">
+                    </div>
+                    <h3>Interview Coding Practice</h3>
+                    <p>Solve real-world interview questions from top companies using structured problem solving and time-optimized solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-container">
+                <div class="cta-content">
+                    <h2>Ready to Ace Your Next Interview?</h2>
+                    <p>Join thousands of successful students who landed their dream jobs with AIONYX</p>
+                    <div class="cta-buttons">
+                        <a href="student-signup.html" class="btn btn-white">
+                            <i class="fas fa-rocket"></i>
+                            Start Free Trial
+                        </a>
+                        <a href="student-login.html" class="btn btn-outline" style="border-color: white; color: white;">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Sign In
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-background">
+            <canvas id="dotCanvas" class="dot-pattern"></canvas>
+        </div>
+        
+        <div class="container">
+            <!-- Get In Touch Header -->
+            <div class="contact-header" style="text-align: center; margin-bottom: 4rem; animation: fadeInUp 0.8s ease-out;">
+                <span class="contact-badge" style="display: inline-block;">— Get In Touch —</span>
+                <h2 class="contact-title" style="margin-bottom: 1rem;">
+                    Let's Build Something <span class="highlight">Amazing Together</span>
+                </h2>
+                <p class="contact-description" style="max-width: 700px; margin: 0 auto;">
+                    Have a project in mind? Looking for expert consultation? We're here to help transform your ideas into reality.
+                </p>
+            </div>
+
+            <!-- Quick Contact Cards -->
+            <div class="quick-contact-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 4rem; animation: fadeInUp 0.8s ease-out 0.2s both;">
+                <a href="mailto:support@aionyx.com" class="quick-contact-card" style="text-decoration: none;">
+                    <div class="quick-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4 style="color: white; font-size: 1.1rem; margin-bottom: 0.5rem;">Email Us</h4>
+                    <p style="color: #60a5fa; font-size: 0.9rem; margin: 0;">Quick Reply</p>
+                </a>
+
+                <a href="tel:+919482119446" class="quick-contact-card" style="text-decoration: none;">
+                    <div class="quick-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h4 style="color: white; font-size: 1.1rem; margin-bottom: 0.5rem;">Call Us</h4>
+                    <p style="color: #60a5fa; font-size: 0.9rem; margin: 0;">Direct Line</p>
+                </a>
+
+                <a href="https://whatsapp.com/channel/0029VbBktvfAYlUS6kToth1B" target="_blank" class="quick-contact-card" style="text-decoration: none;">
+                    <div class="quick-contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h4 style="color: white; font-size: 1.1rem; margin-bottom: 0.5rem;">WhatsApp</h4>
+                    <p style="color: #60a5fa; font-size: 0.9rem; margin: 0;">Chat Now</p>
+                </a>
+
+                <a href="#contact-form" class="quick-contact-card" style="text-decoration: none;">
+                    <div class="quick-contact-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h4 style="color: white; font-size: 1.1rem; margin-bottom: 0.5rem;">Schedule</h4>
+                    <p style="color: #60a5fa; font-size: 0.9rem; margin: 0;">Book Meeting</p>
+                </a>
+            </div>
+
+            <div class="contact-grid" style="animation: fadeInUp 0.8s ease-out 0.4s both;">
+                <!-- Left Side - Get in Touch & Visit Our Office -->
+                <div class="contact-info">
+                    <div class="contact-info-section" style="margin-bottom: 3rem;">
+                        <h3 style="color: white; font-size: 1.8rem; margin-bottom: 1.5rem; font-weight: 700;">Get in Touch</h3>
+                        <p style="color: #94a3b8; font-size: 1.05rem; line-height: 1.7; margin-bottom: 2rem;">
+                            We're here to help and answer any question you might have. We look forward to hearing from you!
+                        </p>
+                    </div>
+
+                    <!-- Visit Our Office -->
+                    <div class="office-info-section">
+                        <h3 style="color: #60a5fa; font-size: 1.3rem; margin-bottom: 1.5rem; font-weight: 700;">
+                            <i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i>Visit Our Office
+                        </h3>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <div class="contact-detail-label">Address</div>
+                                <div class="contact-detail-value" style="font-size: 1rem; line-height: 1.6;">
+                                    C/O Sujatha, W/O Harish<br>
+                                    Near Hygoli House Mala<br>
+                                    Karkala, Karnataka, India - 574122
+                                </div>
+                                <a href="https://maps.google.com/?q=Haigoli+House,+Mullur,+Mala,+Karnataka+574122" 
+                                   target="_blank" 
+                                   style="display: inline-block; margin-top: 0.75rem; color: #60a5fa; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease;">
+                                    <i class="fas fa-directions"></i> Get Directions
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <div class="contact-detail-label">Email Us</div>
+                                <div class="contact-detail-value">
+                                    <a href="mailto:nishan@algoorbit.in" style="color: white; text-decoration: none;">nishan@algoorbit.in</a>
+                                </div>
+                                <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 0.25rem;">We'll respond within 24 hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <div class="contact-detail-label">Call Us</div>
+                                <div class="contact-detail-value">
+                                    <a href="tel:+919482119446" style="color: white; text-decoration: none;">+91 94821 19446</a><br>
+                                    <a href="tel:+919380719446" style="color: white; text-decoration: none;">+91 93807 19446</a>
+                                </div>
+                                <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 0.25rem;">Mon - Sat, 9AM - 6PM IST</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <div class="contact-detail-label">Connect With Us</div>
+                                <div class="social-links" style="display: flex; gap: 1rem; margin-top: 0.75rem;">
+                                    <a href="#" style="width: 40px; height: 40px; background: rgba(96, 165, 250, 0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #60a5fa; text-decoration: none; transition: all 0.3s ease;">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" style="width: 40px; height: 40px; background: rgba(96, 165, 250, 0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #60a5fa; text-decoration: none; transition: all 0.3s ease;">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" style="width: 40px; height: 40px; background: rgba(96, 165, 250, 0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #60a5fa; text-decoration: none; transition: all 0.3s ease;">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" style="width: 40px; height: 40px; background: rgba(96, 165, 250, 0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #60a5fa; text-decoration: none; transition: all 0.3s ease;">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side - Contact Form -->
+                <div class="contact-form-container" id="contact-form">
+                    <h3 style="color: white; font-size: 1.5rem; margin-bottom: 1.5rem; font-weight: 700;">Send Us a Message</h3>
+                    <p style="color: #94a3b8; margin-bottom: 2rem;">Fill out the form below and we'll get back to you as soon as possible.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="fullName">Full Name</label>
+                                <div class="form-input-icon">
+                                    <input type="text" id="fullName" class="form-input" placeholder="John Doe" required>
+                                    <i class="fas fa-user input-icon"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address</label>
+                                <div class="form-input-icon">
+                                    <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                                    <i class="fas fa-envelope input-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number</label>
+                                <div class="form-input-icon">
+                                    <input type="tel" id="phone" class="form-input" placeholder="+91 98765 43210">
+                                    <i class="fas fa-phone input-icon"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="subject">Subject</label>
+                                <select id="subject" class="form-select" required>
+                                    <option value="">Select a Subject</option>
+                                    <option value="consultancy">IT Consultancy Services</option>
+                                    <option value="development">Product Development</option>
+                                    <option value="training">Enterprise Training</option>
+                                    <option value="internship">Internship Inquiry</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="general">General Inquiry</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea id="message" class="form-textarea" placeholder="Write your message here..." required rows="5"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="form-submit">
+                            Send Message
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Our Office Section with Image and Map -->
+    <section class="office-location-section" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: 4rem 0; position: relative; overflow: hidden;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
+            <!-- Section Header -->
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 style="color: #60a5fa; font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem;">
+                    <i class="fas fa-map-marker-alt" style="margin-right: 0.75rem;"></i>Visit Our Office
+                </h2>
+                <p style="color: #94a3b8; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">
+                    Located in the heart of Karnataka, we're easily accessible and always ready to welcome you.
+                </p>
+            </div>
+
+            <!-- Content Grid -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;">
+                
+                <!-- Left Side - Office Image -->
+                <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); border: 1px solid rgba(96, 165, 250, 0.2);">
+                    <!-- Add office1.jpg to images folder or it will show the hero image as fallback -->
+                    <img src="images/office1.jpg" 
+                         alt="Algo Orbit Office" 
+                         style="width: 100%; height: auto; display: block; object-fit: cover;"
+                         onerror="this.src='images/hero_coding_workspace.png'">
+                    <div style="padding: 1.5rem; background: rgba(15, 23, 42, 0.8);">
+                        <h3 style="color: #60a5fa; font-size: 1.3rem; font-weight: 600; margin-bottom: 0.5rem;">
+                            Algo Orbit Innovations
+                        </h3>
+                        <p style="color: #94a3b8; font-size: 0.95rem; margin: 0;">
+                            Enterprise IT Solutions Hub
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Side - Google Map -->
+                <div style="background: rgba(255, 255, 255, 0.05); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); border: 1px solid rgba(96, 165, 250, 0.2); height: 100%;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.123456789!2d74.9!3d13.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDEyJzAwLjAiTiA3NMKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin&q=Haigoli+House,+Mullur,+Mala,+Karnataka+574122"
+                        width="100%" 
+                        height="450" 
+                        style="border:0; display: block;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div style="padding: 1.5rem; background: rgba(15, 23, 42, 0.8);">
+                        <div style="display: flex; align-items: start; gap: 1rem;">
+                            <div style="flex-shrink: 0; width: 40px; height: 40px; background: rgba(96, 165, 250, 0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-map-marked-alt" style="color: #60a5fa; font-size: 1.2rem;"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: white; font-size: 1.1rem; font-weight: 600; margin: 0 0 0.5rem 0;">Address</h4>
+                                <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+                                    C/O Sujatha, W/O Harish<br>
+                                    Near Hygoli House Mala<br>
+                                    Karkala, Karnataka, India - 574122
+                                </p>
+                                <a href="https://maps.google.com/?q=Haigoli+House,+Mullur,+Mala,+Karnataka+574122" 
+                                   target="_blank"
+                                   style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem; padding: 0.75rem 1.5rem; background: rgba(96, 165, 250, 0.2); color: #60a5fa; text-decoration: none; border-radius: 8px; font-size: 0.95rem; font-weight: 500; transition: all 0.3s ease; border: 1px solid rgba(96, 165, 250, 0.3);">
+                                    <i class="fas fa-directions"></i>
+                                    Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Responsive Styles -->
+            <style>
+                @media (max-width: 768px) {
+                    .office-location-section .container > div:nth-child(2) {
+                        grid-template-columns: 1fr !important;
+                        gap: 2rem !important;
+                    }
+                    .office-location-section h2 {
+                        font-size: 2rem !important;
+                    }
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-code"></i> AIONYX</h3>
+                    <p>Empowering developers to master coding interviews with AI-powered learning and expert guidance.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Problems</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 AIONYX. All rights reserved. Built with ❤️ for developers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Manager -->
+    <script src="js/theme.js"></script>
+    
+    <!-- Animated Dot Canvas Background -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animated dot pattern
+            const canvas = document.getElementById('dotCanvas');
+            if (canvas) {
+                const ctx = canvas.getContext('2d');
+                const section = document.querySelector('.contact-section');
+                
+                function resizeCanvas() {
+                    canvas.width = section.offsetWidth;
+                    canvas.height = section.offsetHeight;
+                }
+                
+                resizeCanvas();
+                window.addEventListener('resize', resizeCanvas);
+                
+                const dots = [];
+                const numDots = 150;
+                const maxDistance = 150;
+                
+                // Create dots
+                for (let i = 0; i < numDots; i++) {
+                    dots.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        vx: (Math.random() - 0.5) * 0.5,
+                        vy: (Math.random() - 0.5) * 0.5,
+                        radius: Math.random() * 2 + 1
+                    });
+                }
+                
+                function animate() {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                    
+                    // Update and draw dots
+                    dots.forEach((dot, i) => {
+                        dot.x += dot.vx;
+                        dot.y += dot.vy;
+                        
+                        // Bounce off edges
+                        if (dot.x < 0 || dot.x > canvas.width) dot.vx *= -1;
+                        if (dot.y < 0 || dot.y > canvas.height) dot.vy *= -1;
+                        
+                        // Draw dot
+                        ctx.beginPath();
+                        ctx.arc(dot.x, dot.y, dot.radius, 0, Math.PI * 2);
+                        ctx.fillStyle = 'rgba(96, 165, 250, 0.6)';
+                        ctx.fill();
+                        
+                        // Connect nearby dots
+                        for (let j = i + 1; j < dots.length; j++) {
+                            const dx = dots[j].x - dot.x;
+                            const dy = dots[j].y - dot.y;
+                            const distance = Math.sqrt(dx * dx + dy * dy);
+                            
+                            if (distance < maxDistance) {
+                                ctx.beginPath();
+                                ctx.moveTo(dot.x, dot.y);
+                                ctx.lineTo(dots[j].x, dots[j].y);
+                                ctx.strokeStyle = `rgba(96, 165, 250, ${0.2 * (1 - distance / maxDistance)})`;
+                                ctx.lineWidth = 1;
+                                ctx.stroke();
+                            }
+                        }
+                    });
+                    
+                    requestAnimationFrame(animate);
+                }
+                
+                animate();
+            }
+            
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thank you for reaching out! We will get back to you soon.');
+                    contactForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- MacBook workspace with code -->
+  <defs>
+    <linearGradient id="desk4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f9fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e9ecef;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background - clean desk -->
+  <rect width="600" height="400" fill="url(#desk4)"/>
+  
+  <!-- MacBook Pro -->
+  <rect x="100" y="240" width="400" height="130" fill="#9ca3af" rx="8"/>
+  <rect x="105" y="245" width="390" height="120" fill="#d1d5db" rx="6"/>
+  
+  <!-- MacBook screen -->
+  <rect x="120" y="60" width="360" height="190" fill="#374151" rx="12" stroke="#1f2937" stroke-width="6"/>
+  <rect x="130" y="70" width="340" height="170" fill="#111827" rx="6"/>
+  
+  <!-- VS Code interface -->
+  <!-- Top bar -->
+  <rect x="130" y="70" width="340" height="20" fill="#1e293b" rx="6 6 0 0"/>
+  <circle cx="145" cy="80" r="4" fill="#ef4444"/>
+  <circle cx="160" cy="80" r="4" fill="#f59e0b"/>
+  <circle cx="175" cy="80" r="4" fill="#10b981"/>
+  
+  <!-- Sidebar -->
+  <rect x="130" y="90" width="40" height="150" fill="#1e293b"/>
+  <rect x="138" y="100" width="24" height="24" fill="#3b82f6" rx="4" opacity="0.8"/>
+  <rect x="138" y="130" width="24" height="24" fill="#64748b" rx="4" opacity="0.6"/>
+  <rect x="138" y="160" width="24" height="24" fill="#64748b" rx="4" opacity="0.6"/>
+  
+  <!-- Code area -->
+  <g font-family="monospace" font-size="9">
+    <!-- Code content -->
+    <text x="180" y="110" fill="#9ca3af">1</text>
+    <text x="195" y="110" fill="#c678dd">import</text>
+    <text x="235" y="110" fill="#98c379"> React </text>
+    <text x="275" y="110" fill="#c678dd">from</text>
+    <text x="310" y="110" fill="#98c379"> 'react'</text>
+    
+    <text x="180" y="125" fill="#9ca3af">2</text>
+    
+    <text x="180" y="140" fill="#9ca3af">3</text>
+    <text x="195" y="140" fill="#c678dd">const</text>
+    <text x="235" y="140" fill="#61afef"> App</text>
+    <text x="260" y="140" fill="#abb2bf"> = () => {</text>
+    
+    <text x="180" y="155" fill="#9ca3af">4</text>
+    <text x="195" y="155" fill="#c678dd">  return</text>
+    <text x="240" y="155" fill="#abb2bf"> (</text>
+    
+    <text x="180" y="170" fill="#9ca3af">5</text>
+    <text x="205" y="170" fill="#e06c75">    &lt;div</text>
+    <text x="240" y="170" fill="#d19a66"> className</text>
+    <text x="295" y="170" fill="#abb2bf">=</text>
+    <text x="303" y="170" fill="#98c379">"app"</text>
+    <text x="340" y="170" fill="#e06c75">&gt;</text>
+    
+    <text x="180" y="185" fill="#9ca3af">6</text>
+    <text x="215" y="185" fill="#e06c75">      &lt;h1</text>
+    <text x="245" y="185" fill="#e06c75">&gt;</text>
+    <text x="253" y="185" fill="#abb2bf">Hello</text>
+    <text x="285" y="185" fill="#e06c75">&lt;/h1&gt;</text>
+    
+    <text x="180" y="200" fill="#9ca3af">7</text>
+    <text x="205" y="200" fill="#e06c75">    &lt;/div&gt;</text>
+    
+    <text x="180" y="215" fill="#9ca3af">8</text>
+    <text x="195" y="215" fill="#abb2bf">  )</text>
+    
+    <text x="180" y="230" fill="#9ca3af">9</text>
+    <text x="195" y="230" fill="#abb2bf">}</text>
+  </g>
+  
+  <!-- Phone on right -->
+  <rect x="520" y="150" width="60" height="110" fill="#1f2937" rx="8"/>
+  <rect x="525" y="160" width="50" height="90" fill="#111827" rx="4"/>
+  
+  <!-- Wireless earbuds case -->
+  <rect x="30" y="200" width="50" height="30" fill="#f8fafc" rx="15"/>
+  <circle cx="42" cy="215" r="8" fill="#e2e8f0"/>
+  <circle cx="68" cy="215" r="8" fill="#e2e8f0"/>
+  
+  <!-- Coffee cup (minimalist) -->
+  <rect x="520" y="300" width="50" height="60" fill="#ffffff" rx="4" stroke="#e5e7eb" stroke-width="2"/>
+  <ellipse cx="545" cy="300" rx="25" ry="10" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+</svg>
